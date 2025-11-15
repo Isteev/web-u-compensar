@@ -1,0 +1,7 @@
+# Archivos CSS compilados
+style.css
+style.css.map
+
+# Dependencias de Node
+node_modules/
+package-lock.json

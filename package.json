@@ -1,0 +1,12 @@
+{
+  "name": "web-u-compensar",
+  "version": "1.0.0",
+  "description": "Proyecto web con Sass",
+  "scripts": {
+    "sass": "sass scss/style.scss style.css --watch",
+    "build-css": "sass scss/style.scss style.css"
+  },
+  "devDependencies": {
+    "sass": "^1.69.0"
+  }
+}
